@@ -93,7 +93,7 @@ export default function App() {
     setGeminiData(null);
 
     const GEMINI_API_KEY = process.env.REACT_APP_GEMINI_API_KEY;
-    const api_url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${GEMINI_API_KEY}`;
+    const api_url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`;
 
     let prompt;
     const pAge = parseFloat(predictedAge);
